@@ -6,9 +6,9 @@
 
 #. 2
 
-# color = ["Red","Green","blue","Yellow"]
-# for colors in color:
-# 	print(colors)
+color = ["Red","Green","blue","Yellow"]
+for colors in color:
+	print(colors)
 
 #3.-----break statment in for loop------
 
